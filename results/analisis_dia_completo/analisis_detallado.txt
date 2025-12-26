@@ -1,0 +1,106 @@
+================================================================================
+ANÁLISIS DETALLADO DEL DÍA COMPLETO
+================================================================================
+
+1. RESUMEN GENERAL
+--------------------------------------------------------------------------------
+Total de ventanas: 5738
+Duración: 23.91 horas
+
+2. DISTRIBUCIÓN DE COMPORTAMIENTOS
+--------------------------------------------------------------------------------
+GRAZING        :  3235 ventanas ( 56.4%) = 13.48 horas
+WALKING        :  1354 ventanas ( 23.6%) =  5.64 horas
+RUMINATING     :   481 ventanas (  8.4%) =  2.00 horas
+RESTING        :   459 ventanas (  8.0%) =  1.91 horas
+OTHER          :   209 ventanas (  3.6%) =  0.87 horas
+
+3. ESTADÍSTICAS DE FEATURES POR COMPORTAMIENTO
+--------------------------------------------------------------------------------
+
+RESTING:
+  Acelerómetro:
+    var_total:       media=   24.81, std=   52.33
+    mean_total:      media=  533.53, std=  254.48
+    ratio_vert_hor:  media=    1.02, std=    0.54
+  Giroscopio:
+    gyro_mean:       media=    1.31, std=    0.15
+    gyro_var_total:  media=    0.34, std=    0.87
+    gyro_rot_ratio:  media=    0.58, std=    0.09
+
+WALKING:
+  Acelerómetro:
+    var_total:       media=17568.95, std=15021.37
+    mean_total:      media=  382.30, std=  157.79
+    ratio_vert_hor:  media=    0.58, std=    0.31
+  Giroscopio:
+    gyro_mean:       media=   19.36, std=    9.28
+    gyro_var_total:  media=  402.72, std=  426.20
+    gyro_rot_ratio:  media=    0.83, std=    0.22
+
+RUMINATING:
+  Acelerómetro:
+    var_total:       media=   32.54, std=   53.43
+    mean_total:      media=  618.28, std=  169.57
+    ratio_vert_hor:  media=    1.17, std=    0.51
+  Giroscopio:
+    gyro_mean:       media=    1.42, std=    0.40
+    gyro_var_total:  media=    1.38, std=   14.35
+    gyro_rot_ratio:  media=    0.66, std=    0.12
+
+GRAZING:
+  Acelerómetro:
+    var_total:       media= 2261.99, std= 4642.28
+    mean_total:      media=  480.36, std=  226.13
+    ratio_vert_hor:  media=    1.23, std=    0.67
+  Giroscopio:
+    gyro_mean:       media=   11.29, std=    9.31
+    gyro_var_total:  media=  177.32, std=  217.28
+    gyro_rot_ratio:  media=    0.99, std=    0.49
+
+OTHER:
+  Acelerómetro:
+    var_total:       media=  133.19, std=  283.46
+    mean_total:      media=  529.88, std=  169.34
+    ratio_vert_hor:  media=    0.93, std=    0.98
+  Giroscopio:
+    gyro_mean:       media=    1.83, std=    0.35
+    gyro_var_total:  media=    4.07, std=    4.72
+    gyro_rot_ratio:  media=    0.69, std=    0.14
+
+4. DISTRIBUCIÓN POR HORA
+--------------------------------------------------------------------------------
+behavior  GRAZING  OTHER  RESTING  RUMINATING  WALKING
+hour                                                  
+0             155      4        2           6       72
+1             146      6       38          34       15
+2              39     14      119          54       13
+3             128     13       11          21       65
+4             138     12        7          22       60
+5             159     10        8          12       50
+6             124     25        4          18       68
+7             127     13        2          10       87
+8             125     12        2          16       84
+9             138      7        5          12       77
+10            139     10        4          13       73
+11            127      0        1           5      106
+12            130      5        2          10       92
+13             60     14       69          76       20
+14            136      6       42          19       36
+15            136     14       11          15       63
+16            170      1        0           3       65
+17            153      3        2           3       78
+18            154      8        2          19       57
+19            160      4       29          29       17
+20             93     13       92          36        6
+21            150      7        5          32       45
+22            153      7        2          16       61
+23            195      1        0           0       44
+
+5. COMPARACIÓN CON EXPECTATIVA BIOLÓGICA (24h)
+--------------------------------------------------------------------------------
+Comportamiento    Esperado  Observado   Diferencia
+--------------------------------------------------------------------------------
+RESTING              8.0h       1.9h       -6.1h
+RUMINATING           8.0h       2.0h       -6.0h
+GRAZING              8.0h      13.5h       +5.5h

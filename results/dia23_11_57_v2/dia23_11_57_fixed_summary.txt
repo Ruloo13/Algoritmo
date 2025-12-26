@@ -1,0 +1,14 @@
+============================================================
+RESUMEN DE CLASIFICACIÓN
+============================================================
+Archivo: data\raw\dia23_11_57_fixed.csv
+Total de ventanas: 139
+Duración: 711.7 seg
+Comportamiento más común: OTHER
+
+Distribución:
+  GRAZING: 36 (25.9%)
+  OTHER: 43 (30.9%)
+  RESTING: 22 (15.8%)
+  RUMINATING: 3 (2.2%)
+  WALKING: 35 (25.2%)

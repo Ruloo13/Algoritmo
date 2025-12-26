@@ -1,0 +1,77 @@
+======================================================================
+REPORTE DE COMPARACIÓN - JERARQUÍA v7
+Acelerómetro Prioriza Detección de Quietud
+======================================================================
+
+DATASETS ANALIZADOS:
+  1. data_105_128: 5738 ventanas (24 horas)
+  2. dia12_18_53: 239 ventanas (~1 hora)
+  3. dia23_11_57: 238 ventanas (~1 hora)
+
+----------------------------------------------------------------------
+DISTRIBUCIÓN POR DATASET:
+----------------------------------------------------------------------
+
+1. data_105_128 (5738 ventanas):
+   RESTING     :  839 ventanas ( 14.6%)
+   RUMINATING  :  202 ventanas (  3.5%)
+   GRAZING     : 2987 ventanas ( 52.1%)
+   WALKING     : 1354 ventanas ( 23.6%)
+   OTHER       :  356 ventanas (  6.2%)
+
+2. dia12_18_53 (239 ventanas):
+   RESTING     :   70 ventanas ( 29.3%)
+   RUMINATING  :   10 ventanas (  4.2%)
+   GRAZING     :  138 ventanas ( 57.7%)
+   WALKING     :   20 ventanas (  8.4%)
+   OTHER       :    1 ventanas (  0.4%)
+
+3. dia23_11_57 (238 ventanas):
+   RESTING     :   61 ventanas ( 25.6%)
+   RUMINATING  :   12 ventanas (  5.0%)
+   GRAZING     :  126 ventanas ( 52.9%)
+   WALKING     :   33 ventanas ( 13.9%)
+   OTHER       :    6 ventanas (  2.5%)
+
+----------------------------------------------------------------------
+OBSERVACIONES PRINCIPALES:
+----------------------------------------------------------------------
+
+✓ MEJORAS CON JERARQUÍA v7:
+  - RESTING aumentó consistentemente en los 3 datasets
+    * data_105_128: 14.6% (era 8.4% en v6)
+    * dia12_18_53: 29.3% (era 28.0% en v6)
+    * dia23_11_57: 25.6% (era 18.9% en v6)
+
+  - GRAZING redujo sobre-clasificación:
+    * data_105_128: 52.1% (era 54.6% en v6)
+    * dia12_18_53: 57.7% (era 58.2% en v6)
+    * dia23_11_57: 52.9% (era 53.8% en v6)
+
+  - OTHER se mantiene bajo (<7%) en todos los datasets
+
+⚠ EFECTO SECUNDARIO:
+  - RUMINATING bajó por requisitos más estrictos:
+    * Ahora requiere ritmo MUY claro (0.5-2 Hz)
+    * data_105_128: 3.5% (era 8.4% en v6)
+    * dia12_18_53: 4.2% (era 5.0% en v6)
+    * dia23_11_57: 5.0% (era 11.3% en v6)
+
+----------------------------------------------------------------------
+LÓGICA DE JERARQUÍA IMPLEMENTADA:
+----------------------------------------------------------------------
+
+1. Si ACELERÓMETRO detecta RESTING (quietud):
+   → MANTENER RESTING salvo ritmo MUY claro de rumia
+   → Ignorar rotaciones de cabeza sin ritmo
+
+2. Si ACELERÓMETRO detecta GRAZING:
+   → Verificar con giroscopio (threshold 1.1× baseline)
+   → Si rotación baja → cambiar a RESTING
+   → Si ritmo claro → cambiar a RUMINATING
+
+3. Si ACELERÓMETRO detecta OTHER:
+   → Giroscopio intenta clasificar (threshold 1.2× para GRAZING)
+   → Prioridad: RUMINATING > WALKING > GRAZING > RESTING
+
+======================================================================

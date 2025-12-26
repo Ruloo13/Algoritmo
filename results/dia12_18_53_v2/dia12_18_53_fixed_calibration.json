@@ -1,0 +1,19 @@
+{
+  "gravity_ref": [
+    0.9266407184574023,
+    0.16142953001738733,
+    0.33952538304980207
+  ],
+  "g_magnitude": 1005.6747361062996,
+  "intensity_params": {
+    "baseline_var": 11.802482662615184,
+    "baseline_mean": 169.6642131791026,
+    "grazing_var": 332.7724582172093,
+    "grazing_mean": 123.75909813923742,
+    "walking_var": 22764.409632968283,
+    "walking_mean": 450.76660279985134,
+    "scale_factor": 0.0847279363660951
+  },
+  "sample_rate": 10,
+  "window_size": 51
+}

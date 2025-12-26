@@ -1,0 +1,14 @@
+============================================================
+RESUMEN DE CLASIFICACIÓN
+============================================================
+Archivo: data\raw\csv_filtered\data_95_103_consolidated.csv
+Total de ventanas: 2150
+Duración: 32250.0 seg
+Comportamiento más común: RESTING
+
+Distribución:
+  GRAZING: 417 (19.4%)
+  OTHER: 230 (10.7%)
+  RESTING: 1382 (64.3%)
+  RUMINATING: 95 (4.4%)
+  WALKING: 26 (1.2%)

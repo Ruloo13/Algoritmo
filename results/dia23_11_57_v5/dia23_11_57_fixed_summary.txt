@@ -1,0 +1,13 @@
+============================================================
+RESUMEN DE CLASIFICACIÓN
+============================================================
+Archivo: data\raw\dia23_11_57_fixed.csv
+Total de ventanas: 238
+Duración: 3570.0 seg
+Comportamiento más común: WALKING
+
+Distribución:
+  GRAZING: 53 (22.3%)
+  OTHER: 29 (12.2%)
+  RESTING: 44 (18.5%)
+  WALKING: 112 (47.1%)
